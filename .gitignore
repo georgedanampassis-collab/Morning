@@ -1,0 +1,7 @@
+.env
+CLAUDE.local.md
+.claude/settings.local.json
+.venv/
+.tmp/
+__pycache__/
+*.pyc
